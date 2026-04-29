@@ -1,0 +1,35 @@
+/**
+ * resume-templates.css
+ * Styles applied INSIDE the live preview resume paper
+ * These are kept separate so they can also be used in print/export
+ */
+
+/* Base paper */
+.resume-paper {
+    font-size: 11pt;
+    line-height: 1.5;
+    color: #111;
+}
+
+/* ===== MODERN TEMPLATE ===== */
+.template-modern {
+    /* Sidebar handled inline via JS render */
+}
+
+/* ===== CLASSIC TEMPLATE ===== */
+.template-classic {
+    background: #fff;
+}
+
+/* ===== MINIMAL TEMPLATE ===== */
+.template-minimal {
+    background: #fff;
+}
+
+/* Print styles for PDF capture */
+@media print {
+    .resume-paper {
+        box-shadow: none !important;
+        border-radius: 0 !important;
+    }
+}
